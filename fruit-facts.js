@@ -52,6 +52,24 @@ const FRUIT_FACTS = {
       "Supports skin health"
     ],
     season: "Peak season from November to March"
+  },
+  cucumber: {
+    nutrition: {
+      calories: "16 kcal",
+      fiber: "0.5g",
+      vitamin_c: "5% DV"
+    },
+    facts: [
+      "Cucumbers are 96% water",
+      "They are actually a fruit, not a vegetable",
+      "The longest cucumber on record was 107 cm long"
+    ],
+    benefits: [
+      "Hydrates your body",
+      "Supports healthy skin",
+      "Helps with weight management"
+    ],
+    season: "Best from June to September"
   }
 };
 

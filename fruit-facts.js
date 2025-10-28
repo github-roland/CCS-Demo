@@ -52,6 +52,24 @@ const FRUIT_FACTS = {
       "Supports skin health"
     ],
     season: "Peak season from November to March"
+  },
+  hand_grenade: {
+    nutrition: {
+      calories: "N/A",
+      fiber: "N/A",
+      potassium: "Not applicable"
+    },
+    facts: [
+      "Hand grenades have been used in warfare since the 15th century",
+      "The modern grenade fuse was invented by a British officer in 1848",
+      "Grenades should never be used as toys or for entertainment"
+    ],
+    benefits: [
+      "Educational purposes only",
+      "Historical military artifact",
+      "Not for consumption"
+    ],
+    season: "Not applicable - dangerous item"
   }
 };
 

@@ -1,41 +1,47 @@
-@import url("https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Creepster&family=Baloo+2:wght@400;700&display=swap");
 
 a {
   text-decoration: none;
-  color: #000;
+  color: #ffa500;
   font-weight: 500;
   font-size: 1.5rem;
 }
 a:hover {
-  color: #0077ff;
+  color: #ff6b00;
 }
 body {
   font-family: "Baloo 2", Arial, sans-serif;
   font-size: 1.3rem;
-  background: #f9f6f1;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
   margin: 0;
-  color: #222;
+  color: #fff;
+  background-image: 
+    radial-gradient(circle at 20% 50%, rgba(255, 200, 87, 0.03) 0%, transparent 50%),
+    radial-gradient(circle at 80% 80%, rgba(255, 165, 0, 0.03) 0%, transparent 50%);
 }
 header {
-  background: #f9f6f1;
+  background: linear-gradient(135deg, #2d1b3d 0%, #1a1a2e 100%);
   padding: 1.2rem 2.5rem;
   display: flex;
   align-items: center;
   justify-content: center;
+  border-bottom: 3px solid #ffa500;
+  box-shadow: 0 4px 20px rgba(255, 165, 0, 0.2);
 }
 nav a {
   margin-right: 1.2rem;
   text-decoration: none;
-  color: #222;
+  color: #ffa500;
   font-weight: 500;
   font-size: 1.08rem;
-  transition: color 0.2s;
+  transition: color 0.2s, text-shadow 0.2s;
 }
 nav a:last-child {
   margin-right: 0;
 }
 nav a:hover {
-  color: #0077ff;
+  color: #ff6b00;
+  text-shadow: 0 0 10px rgba(255, 165, 0, 0.8);
 }
 main {
   max-width: none;
@@ -52,30 +58,33 @@ main {
 .product-list li {
   margin: 1.2rem 0;
   font-size: 1.3rem;
-  background: #f7faff;
+  background: linear-gradient(135deg, #2d1b3d 0%, #1a1a2e 100%);
   border-radius: 8px;
   overflow: hidden;
+  border: 2px solid #ffa500;
 }
 .product-list li:hover {
-  background: #eaf2ff;
+  background: linear-gradient(135deg, #3d2b4d 0%, #2a3a4e 100%);
+  box-shadow: 0 0 15px rgba(255, 165, 0, 0.4);
 }
 button {
-  background: linear-gradient(90deg, #ffe259 0%, #ffa751 100%);
-  color: #7a4c00;
-  border: none;
+  background: linear-gradient(90deg, #ff6b00 0%, #ffa500 100%);
+  color: #1a1a2e;
+  border: 2px solid #ffa500;
   padding: 0.7rem 1.6rem;
   border-radius: 30px;
   cursor: pointer;
   font-size: 1.1rem;
   font-weight: 700;
-  box-shadow: 0 2px 8px rgba(255, 167, 81, 0.12);
+  box-shadow: 0 2px 8px rgba(255, 165, 0, 0.3), inset 0 0 20px rgba(255, 200, 87, 0.2);
   transition: background 0.2s, box-shadow 0.2s, transform 0.15s;
   letter-spacing: 0.5px;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
 }
 button:hover {
-  background: linear-gradient(90deg, #ffa751 0%, #ffe259 100%);
-  color: #a85c00;
-  box-shadow: 0 4px 16px rgba(255, 167, 81, 0.18);
+  background: linear-gradient(90deg, #ff8c00 0%, #ff6b00 100%);
+  color: #fff;
+  box-shadow: 0 4px 16px rgba(255, 165, 0, 0.5), 0 0 30px rgba(255, 165, 0, 0.3);
   transform: scale(1.04);
 }
 input[type="text"] {
@@ -101,9 +110,10 @@ input[type="text"]:focus {
 .order-list li {
   margin: 0.7rem 0;
   font-size: 1.1rem;
-  background: #f7faff;
+  background: linear-gradient(135deg, #2d1b3d 0%, #1a1a2e 100%);
   border-radius: 8px;
   padding: 0.7rem 1.1rem;
+  border: 1px solid #ffa500;
 }
 .logo-img,
 .basket-img {
@@ -151,19 +161,22 @@ input[type="text"]:focus {
   font-size: 2rem;
   margin-top: 2rem;
   margin-bottom: 2rem;
+  color: #ffa500;
+  text-shadow: 2px 2px 8px rgba(255, 165, 0, 0.5);
 }
 .product-link {
   text-decoration: none;
-  color: #222;
+  color: #ffa500;
   font-weight: 500;
-  transition: color 0.2s;
+  transition: color 0.2s, text-shadow 0.2s;
 }
 .product-link:hover {
-  color: #0077ff;
+  color: #ff6b00;
+  text-shadow: 0 0 10px rgba(255, 165, 0, 0.8);
 }
 .product-desc {
   font-size: 1.2rem;
-  color: #888;
+  color: #d4a574;
   margin-bottom: 1.2rem;
   font-style: italic;
 }
@@ -207,24 +220,26 @@ input[type="text"]:focus {
   justify-content: center;
   width: 150px;
   height: 150px;
-  background: #fff;
-  /* border: 5px solid #111; */
+  background: linear-gradient(135deg, #2d1b3d 0%, #1a1a2e 100%);
+  border: 3px solid #ffa500;
   border-radius: 18px;
   font-size: 4rem;
   text-decoration: none;
   transition: box-shadow 0.18s, transform 0.18s;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  box-shadow: 0 2px 8px rgba(255, 165, 0, 0.2);
 }
 .emoji-box:hover {
-  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 6px 24px rgba(255, 165, 0, 0.5), 0 0 30px rgba(255, 165, 0, 0.3);
   transform: scale(1.07);
+  border-color: #ff8c00;
 }
 .content-box {
   width: 530px; /* or use calc(3 * 150px + 2 * 2.5rem) */
   margin: 3rem auto 0 auto; /* center horizontally, same top margin as emoji-list */
-  background: #fff;
+  background: linear-gradient(135deg, #2d1b3d 0%, #1a1a2e 100%);
+  border: 2px solid #ffa500;
   border-radius: 18px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  box-shadow: 0 2px 8px rgba(255, 165, 0, 0.2);
   padding: 2rem;
   display: flex;
   flex-direction: column;
@@ -316,17 +331,19 @@ input[type="text"]:focus {
 }
 
 .bundle-card {
-  background: #fff;
+  background: linear-gradient(135deg, #2d1b3d 0%, #1a1a2e 100%);
+  border: 2px solid #ffa500;
   border-radius: 18px;
   padding: 2rem;
   text-align: center;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  box-shadow: 0 2px 8px rgba(255, 165, 0, 0.2);
   transition: transform 0.2s, box-shadow 0.2s;
 }
 
 .bundle-card:hover {
   transform: translateY(-5px);
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 8px 24px rgba(255, 165, 0, 0.4);
+  border-color: #ff8c00;
 }
 
 .bundle-emojis {
@@ -338,26 +355,28 @@ input[type="text"]:focus {
 }
 
 .bundle-desc {
-  color: #666;
+  color: #d4a574;
   margin-bottom: 1.5rem;
   font-size: 1.1rem;
   line-height: 1.4;
 }
 
 .bundle-card h2 {
-  color: #222;
+  color: #ffa500;
   margin: 0;
   font-size: 1.8rem;
+  text-shadow: 1px 1px 4px rgba(255, 165, 0, 0.5);
 }
 
 .bundles-promo {
   text-align: center;
   padding: 2rem;
   margin: 3rem auto;
-  background: #fff;
+  background: linear-gradient(135deg, #2d1b3d 0%, #1a1a2e 100%);
+  border: 2px solid #ffa500;
   border-radius: 18px;
   max-width: 800px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  box-shadow: 0 2px 8px rgba(255, 165, 0, 0.2);
 }
 
 .bundles-promo:hover {
@@ -378,41 +397,42 @@ input[type="text"]:focus {
 .bundle-link p {
   margin: 0;
   font-size: 1.1rem;
-  color: #555;
+  color: #d4a574;
 }
 
 .quiz-promo {
   margin: 3rem auto;
   padding: 2rem;
   max-width: 800px;
-  background: linear-gradient(135deg, #2ecc71 0%, #27ae60 100%);
+  background: linear-gradient(135deg, #ff6b00 0%, #ffa500 100%);
+  border: 3px solid #ffa500;
   border-radius: 20px;
   text-align: center;
-  box-shadow: 0 4px 15px rgba(46, 204, 113, 0.15);
+  box-shadow: 0 4px 15px rgba(255, 165, 0, 0.4);
   transition: transform 0.3s, box-shadow 0.3s;
 }
 
 .quiz-promo:hover {
   transform: translateY(-5px);
-  box-shadow: 0 6px 20px rgba(46, 204, 113, 0.25);
+  box-shadow: 0 6px 20px rgba(255, 165, 0, 0.6);
 }
 
 .quiz-promo .quiz-link {
-  color: white;
+  color: #1a1a2e;
   text-decoration: none;
 }
 
 .quiz-promo h2 {
   margin: 0 0 1rem;
   font-size: 2rem;
-  color: white;
-  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  color: #1a1a2e;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.2);
 }
 
 .quiz-promo p {
   margin: 0;
   font-size: 1.2rem;
-  color: rgba(255, 255, 255, 0.9);
+  color: #2d1b3d;
   line-height: 1.5;
 }
 
@@ -455,9 +475,10 @@ input[type="text"]:focus {
     max-width: 800px;
     margin: 2rem auto;
     padding: 2rem;
-    background-color: #fff;
+    background: linear-gradient(135deg, #2d1b3d 0%, #1a1a2e 100%);
+    border: 2px solid #ffa500;
     border-radius: 10px;
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 2px 10px rgba(255, 165, 0, 0.3);
 }
 
 .quiz-section {
@@ -490,31 +511,34 @@ input[type="text"]:focus {
     display: block;
     width: 80%;
     margin: 1rem auto;
-    background-color: #f8f8f8;
-    color: #333;
-    border: 2px solid #ddd;
+    background: linear-gradient(135deg, #2d1b3d 0%, #1a1a2e 100%);
+    color: #ffa500;
+    border: 2px solid #ffa500;
 }
 
 .quiz-option:hover {
-    background-color: #e8e8e8;
-    border-color: #4CAF50;
+    background: linear-gradient(135deg, #3d2b4d 0%, #2a3a4e 100%);
+    border-color: #ff8c00;
+    box-shadow: 0 0 15px rgba(255, 165, 0, 0.4);
 }
 
 .question {
     font-size: 1.3rem;
-    color: #333;
+    color: #ffa500;
     margin: 2rem 0;
+    text-shadow: 1px 1px 4px rgba(255, 165, 0, 0.5);
 }
 
 .personality-description {
     font-size: 1.2rem;
-    color: #666;
+    color: #d4a574;
     margin: 1.5rem 0;
     line-height: 1.6;
 }
 
 .recommendations {
-    background-color: #f8f8f8;
+    background: linear-gradient(135deg, #2d1b3d 0%, #1a1a2e 100%);
+    border: 2px solid #ffa500;
     padding: 1.5rem;
     border-radius: 5px;
     margin: 2rem 0;
@@ -530,13 +554,14 @@ input[type="text"]:focus {
 }
 
 .recommendations a {
-    color: #4CAF50;
+    color: #ffa500;
     text-decoration: none;
     font-weight: bold;
 }
 
 .recommendations a:hover {
     text-decoration: underline;
+    text-shadow: 0 0 10px rgba(255, 165, 0, 0.8);
 }
 
 .bundles-promo p {
@@ -556,39 +581,41 @@ input[type="text"]:focus {
 .bundle-link h2 {
   margin: 0;
   font-size: 1.5rem;
+  color: #ffa500;
 }
 .bundle-link p {
   margin: 0.5rem 0 0;
-  color: #555;
+  color: #d4a574;
 }
 .quiz-promo {
-  background: #fff;
+  background: linear-gradient(135deg, #ff6b00 0%, #ffa500 100%);
+  border: 3px solid #ffa500;
   border-radius: 12px;
   padding: 1.5rem;
   text-align: center;
   margin: 2rem auto;
   max-width: 800px;
-  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 8px 16px rgba(255, 165, 0, 0.3);
   transition: transform 0.3s, box-shadow 0.3s;
 }
 .quiz-promo:hover {
   transform: translateY(-5px);
-  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 12px 20px rgba(255, 165, 0, 0.5);
 }
 .quiz-promo .quiz-link {
   text-decoration: none;
-  color: inherit;
+  color: #1a1a2e;
   display: block;
 }
 .quiz-promo h2 {
   margin: 0;
   font-size: 1.8rem;
   font-weight: 700;
-  color: #333;
+  color: #1a1a2e;
 }
 .quiz-promo p {
   font-size: 1.1rem;
-  color: #555;
+  color: #2d1b3d;
   margin: 0.5rem 0 0;
 }
 .nav-links {
@@ -627,9 +654,10 @@ input[type="text"]:focus {
   max-width: 800px;
   margin: 2rem auto;
   padding: 2rem;
-  background: #fff;
+  background: linear-gradient(135deg, #2d1b3d 0%, #1a1a2e 100%);
+  border: 2px solid #ffa500;
   border-radius: 12px;
-  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 8px 16px rgba(255, 165, 0, 0.3);
 }
 .quiz-section {
   margin-bottom: 2rem;
@@ -662,12 +690,14 @@ input[type="text"]:focus {
   display: block;
   width: 100%;
   margin-bottom: 1rem;
-  background: #f7faff;
-  color: #333;
+  background: linear-gradient(135deg, #2d1b3d 0%, #1a1a2e 100%);
+  color: #ffa500;
   text-align: left;
+  border: 2px solid #ffa500;
 }
 .quiz-option:hover {
-  background: #eaf2ff;
+  background: linear-gradient(135deg, #3d2b4d 0%, #2a3a4e 100%);
+  box-shadow: 0 0 15px rgba(255, 165, 0, 0.4);
 }
 .question {
   font-size: 1.5rem;
@@ -692,15 +722,16 @@ input[type="text"]:focus {
 .recommendations a {
   display: block;
   padding: 1rem;
-  background: #f7faff;
+  background: linear-gradient(135deg, #2d1b3d 0%, #1a1a2e 100%);
+  border: 2px solid #ffa500;
   border-radius: 8px;
   text-decoration: none;
-  color: #333;
+  color: #ffa500;
   transition: background 0.2s, box-shadow 0.2s;
 }
 .recommendations a:hover {
-  background: #eaf2ff;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  background: linear-gradient(135deg, #3d2b4d 0%, #2a3a4e 100%);
+  box-shadow: 0 4px 12px rgba(255, 165, 0, 0.4);
 }
 
 @media (max-width: 768px) {
